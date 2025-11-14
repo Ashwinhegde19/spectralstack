@@ -1,0 +1,3 @@
+Hooks placeholder:
+- run-tests.yaml (will run tests post-generation)
+- generate-audit.yaml (will generate ./.kiro/audit/<id>.json)

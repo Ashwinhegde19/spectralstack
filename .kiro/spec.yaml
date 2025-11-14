@@ -1,0 +1,11 @@
+
+title: "Notes App - Demo Spec"
+description: |
+  Create a basic notes app.
+  Backend: 3 endpoints (create, list, delete).
+  Frontend: One page with a form to add notes and a list showing all notes.
+  Add dark mode.
+  Generate tests and Docker files.
+metadata:
+  category: "skeleton-crew"
+  stack: "nestjs-react"

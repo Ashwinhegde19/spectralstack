@@ -1,0 +1,9 @@
+name: CI-placeholder
+on: [push]
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repo ready
+        run: echo "CI placeholder - real CI added later"
